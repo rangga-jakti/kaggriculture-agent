@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Large downloaded dataset (kaggriculture-episodes) — don't commit, it's
+# multi-GB and publicly re-downloadable via:
+#   kaggle datasets download -d georgymamarin/kaggriculture-episodes
+data/
+*.parquet
+
+# Kaggle credentials — never commit these
+kaggle.json
+.kaggle/
+
+# OS/editor cruft
+.DS_Store
+.vscode/
+*.swp
+
+# Optimizer scratch output
+/tmp/
+candidate.py
