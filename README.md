@@ -11,6 +11,8 @@ evolutionary parameter search - and a methodology bug *in that optimizer* that I
 comparing results against the live leaderboard. The honest throughline: measurable iteration beats a
 single clever idea, and every optimizer is only as good as the opponent you evaluate it against.
 
+**Final rating:** 1,843.6 on the last submission (v8), best 1,875.6 (v7), across 8 submissions.
+
 ## The problem
 
 Kaggriculture ([rules](https://github.com/Kaggle/kaggle-environments/blob/master/kaggle_environments/envs/kaggriculture/AGENTS.md)):
